@@ -84,3 +84,19 @@ scripts/redact-rules.ps1
 scripts/update-rules.ps1
 data/
 
+# --- Environment: never commit real values -----------------------------------
+.env.*
+!.env.example
+# --- Build output ------------------------------------------------------------
+.turbo/
+target/
+.gradle/
+*.tsbuildinfo
+# --- Editor and OS -----------------------------------------------------------
+desktop.ini
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+# --- Logs and local scratch --------------------------------------------------
+.copilot-tmp/
+.scratch/
